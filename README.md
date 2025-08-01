@@ -1,69 +1,100 @@
-# React + TypeScript + Vite
+# 🎨 Multi-Theme Switcher App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is a React + TypeScript web application that allows users to switch between **three visually distinct themes**. Each theme changes the layout, fonts, colors, and overall structure of the app.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
 
-## Expanding the ESLint configuration
+- 🖼️ **Three Unique Themes**:
+  - **Theme 1 (Default)**: Minimalist layout, light background, Inter font
+  - **Theme 2**: Dark mode layout with sidebar, Merriweather serif font
+  - **Theme 3**: Colorful card-based layout, Pacifico playful font
+- 🌓 Theme switching with **Context API**
+- 💾 Theme persists using `localStorage`
+- 📱 Fully responsive (Mobile + Desktop)
+- ⚙️ Built with **Vite + Tailwind CSS**
+- 🔄 Smooth animated transitions between themes
+- 🌐 Routes: `/`, `/about`, `/contact`
+- 🔗 Uses [FakeStoreAPI](https://fakestoreapi.com/products) to fetch dummy product data
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+---
 
-```js
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## 🧱 Folder Structure
 
-      // Remove tseslint.configs.recommended and replace with this
-      ...tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      ...tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      ...tseslint.configs.stylisticTypeChecked,
+multi-theme-switcher/
+├── public/ # Static assets
+├── src/
+│ ├── components/ # Header and card components
+│ ├── context/ # ThemeContext setup
+│ ├── layouts/ # Default, Dark, Colorful layouts
+│ ├── pages/ # Home, About, Contact
+│ ├── styles/ # Tailwind and custom theme CSS
+│ ├── App.tsx # App routes + layout handler
+│ ├── main.tsx # Vite entry point
+│ └── index.css # Tailwind base styles
+├── index.html # Main HTML
+├── tailwind.config.js # Tailwind configuration
+├── postcss.config.js # PostCSS setup
+├── tsconfig.json # TypeScript config
+├── vite.config.ts # Vite configuration
+└── README.md # You're here!
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+---
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+## install pacakege
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+npm install react react-dom react-router-dom
+npm install axios
 
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+npm install tailwindcss postcss autoprefixer
+npx tailwindcss init -p
+
+## for css
+
+@import url('https://fonts.googleapis.com/css2?family=Inter&family=Merriweather&family=Pacifico&display=swap');
+
+
+---
+
+## run server
+
+npm run dev
+
+Live project link: https://anilhipsterassignment.vercel.app/
+
+github link : https://github.com/aniljiA1/anilhipsterassignment.git
+
+---
+
+🧪 Test Credentials
+No login required — public theme-based pages only.
+
+🧩 Tech Stack
+⚛️ React + TypeScript
+
+⚡ Vite
+
+🎨 Tailwind CSS
+
+🧠 Context API
+
+🌈 Google Fonts (Inter, Merriweather, Pacifico)
+
+📦 FakeStore API
+
+📝 Future Improvements
+System theme detection
+
+More theme variants (Seasonal, Business, etc.)
+
+Theme preview thumbnails
+
+Accessibility improvements
+
+👤 Author
+Anil Kumar
+Full Stack Developer
+📧 eeeanilkumar1995@gmail.com
+📱 +91-8750427198
+📍 India
